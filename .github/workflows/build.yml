@@ -154,7 +154,7 @@ jobs:
         with:
           name: boot-xiaomi-umi
           path: out/
-          retention-days: 14
+          retention-days: 90
 
       - name: Show the end of the pmbootstrap log on failure
         if: failure()
